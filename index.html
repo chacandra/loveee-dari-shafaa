@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="text-align: center;">
+        <button id="revealButton" style="padding: 10px 20px; border-radius: 20px; border: none; background: #ff4081; color: white;">Love</button>
+        
+        <div id="heartContainer" class="hidden" style="display: none; margin-top: 50px;">
+            <div class="heart"></div>
+            <h2 style="color: #c2185b; font-family: sans-serif;">I Love You!</h2>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('revealButton').onclick = function() {
+            document.getElementById('heartContainer').style.display = 'block';
+            this.style.display = 'none';
+        };
+    </script>
+</body>
+</html>
